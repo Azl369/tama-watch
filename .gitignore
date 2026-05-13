@@ -1,0 +1,15 @@
+# firmware build outputs
+firmware/build/
+*.bin
+*.elf
+*.map
+
+# CAD/EDA temp files
+*.bak
+*.tmp
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
